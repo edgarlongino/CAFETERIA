@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafetería Ejemplo - Práctica 3</title>
+    <style>
+        /* Estilos para que parezca una cafetería real */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4ece1; /* Color crema/café claro */
+            color: #4b3621;
+            margin: 0;
+            padding: 20px;
+        }
+        header {
+            text-align: center;
+            border-bottom: 2px solid #6f4e37;
+            padding-bottom: 20px;
+        }
+        .contenedor {
+            max-width: 800px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        th {
+            background-color: #6f4e37;
+            color: white;
+        }
+        .formulario {
+            margin-top: 30px;
+            background: #fafafa;
+            padding: 20px;
+            border-left: 5px solid #6f4e37;
+        }
+        input, select, button {
+            padding: 10px;
+            margin: 5px 0;
+            width: 100%;
+            box-sizing: border-box;
+        }
+        button {
+            background-color: #6f4e37;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        button:hover {
+            background-color: #4b3621;
+        }
+    </style>
+</head>
+<body>
+
+<div class="contenedor">
+    <header>
+        <h1>☕ Café Central</h1>
+        <p>Práctica 3: Ejemplo de Sistema de Pedidos</p>
+    </header>
+
+    <section>
+        <h2>Nuestro Menú</h2>
+        <table>
+            <tr>
+                <th>Producto</th>
+                <th>Descripción</th>
+                <th>Precio</th>
+            </tr>
+            <tr>
+                <td>Espresso</td>
+                <td>Café intenso y puro.</td>
+                <td>$2.50</td>
+            </tr>
+            <tr>
+                <td>Cappuccino</td>
+                <td>Con espuma de leche y canela.</td>
+                <td>$3.50</td>
+            </tr>
+            <tr>
+                <td>Pastel de Chocolate</td>
+                <td>Rebanada de la casa.</td>
+                <td>$4.00</td>
+            </tr>
+        </table>
+    </section>
+
+    <section class="formulario">
+        <h2>Realizar Pedido</h2>
+        <form action="#" method="POST">
+            <label for="nombre">Nombre del Cliente:</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required>
+
+            <label for="producto">Selecciona tu Café:</label>
+            <select id="producto" name="producto">
+                <option value="espresso">Espresso - $2.50</option>
+                <option value="cappuccino">Cappuccino - $3.50</option>
+                <option value="latte">Latte - $3.75</option>
+            </select>
+
+            <label for="cantidad">Cantidad:</label>
+            <input type="number" id="cantidad" name="cantidad" min="1" value="1">
+
+            <label for="notas">Notas adicionales:</label>
+            <textarea id="notas" name="notas" rows="3" style="width:100%"></textarea>
+
+            <button type="submit">Enviar Pedido</button>
+        </form>
+    </section>
+
+    <footer style="text-align: center; margin-top: 20px; font-size: 0.8em;">
+        <p>© 2026 Sistema de Gestión de Cafetería - Práctica Universitaria</p>
+    </footer>
+</div>
+
+</body>
+</html>
